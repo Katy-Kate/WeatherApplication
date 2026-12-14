@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Житомир",
+    "slug": "zhytomyr",
+    "temperature": "+12°C",
+    "humidity": "78%",
+    "pressure": "748 мм рт. ст."
+  },
+  {
+    "name": "Київ",
+    "slug": "kyiv",
+    "temperature": "+14°C",
+    "humidity": "65%",
+    "pressure": "750 мм рт. ст."
+  },
+  {
+    "name": "Полтава",
+    "slug": "poltava",
+    "temperature": "+11°C",
+    "humidity": "82%",
+    "pressure": "745 мм рт. ст."
+  },
+  {
+    "name": "Суми",
+    "slug": "sumy",
+    "temperature": "+10°C",
+    "humidity": "85%",
+    "pressure": "742 мм рт. ст."
+  }
+]
