@@ -1,6 +1,7 @@
 const express = require('express');
 const hbs = require("hbs");
 const fs = require('fs');
+const { port } = require('./configs/config');
 
 let app = express();
 app.set('view engine', 'hbs');
@@ -38,6 +39,6 @@ app.get('/login',(req,res)=>{
     res.send('There is a Login page');
 });
 
-app.listen(3000, ()=>{
-    console.log('App 1 listening on port 300')
+app.listen(port, ()=>{
+    console.log(`App listening on port ${port}`);
 });
