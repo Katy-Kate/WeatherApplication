@@ -1,6 +1,7 @@
 {
   "scripts": {
-    "start": "nodemon app -e js,hbs"
+    "start": "node app -e js,hbs",
+    "dev": "nodemon app -e js,hbs"
   },
   "dependencies": {
     "express": "^5.3.0",
